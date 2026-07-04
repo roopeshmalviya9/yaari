@@ -7,7 +7,13 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.roopeshmalviya9.Yaari",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSCameraUsageDescription": "Yaari needs camera access for video calls.",
+        "NSMicrophoneUsageDescription": "Yaari needs microphone access for audio and video calls."
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -20,6 +26,43 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#6200ee"
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Yaari needs camera access for video calls.",
+          "microphonePermission": "Yaari needs microphone access for video calls."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Yaari needs access to your photo gallery to find memory photos of your friends.",
+          "savePhotosPermission": "Yaari needs permission to save memory photos.",
+          "isAccessMediaLocationEnabled": false
+        }
+      ],
+      "expo-audio",
+      "expo-asset",
+      [
+        "expo-contacts",
+        {
+          "contactsPermission": "Yaari needs access to your contacts to show your friends who are on Yaari."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "08ccb2c5-9bdd-4918-9506-1f9ea61521e4"
+      }
+    },
+    "owner": "roopeshmalviya9"
   }
 }

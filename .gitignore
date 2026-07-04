@@ -31,10 +31,16 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
 .env*.local
 
 # typescript
 *.tsbuildinfo
+
+# SQLite database files
+*.db
+*.db-shm
+*.db-wal
 
 # generated native folders
 /ios
